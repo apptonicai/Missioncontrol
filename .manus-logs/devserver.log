@@ -1,0 +1,195 @@
+[2026-02-19T01:38:31.243Z] Starting dev server with command: pnpm run dev
+[2026-02-19T01:38:32.171Z] 
+[2026-02-19T01:38:32.171Z] > content_pipeline@1.0.0 dev /home/ubuntu/content_pipeline
+[2026-02-19T01:38:32.171Z] > NODE_ENV=development tsx watch server/_core/index.ts
+[2026-02-19T01:38:32.171Z] 
+[2026-02-19T01:38:35.148Z] [OAuth] Initialized with baseURL: https://api.manus.im
+[2026-02-19T01:38:35.713Z] Server running on http://localhost:3000/
+[2026-02-19T01:41:02.617Z] 8:41:02 PM [tsx] change in ./drizzle/schema.ts Restarting...
+[2026-02-19T01:41:04.524Z] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-02-19T01:41:04.891Z] Server running on http://localhost:3000/
+[2026-02-19T01:41:29.219Z] 8:41:29 PM [tsx] change in ./server/db.ts Restarting...
+[2026-02-19T01:41:30.857Z] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-02-19T01:41:31.150Z] Server running on http://localhost:3000/
+[2026-02-19T01:41:53.820Z] 8:41:53 PM [tsx] change in ./server/routers.ts Restarting...
+[2026-02-19T01:41:55.540Z] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-02-19T01:41:55.834Z] Server running on http://localhost:3000/
+[2026-02-19T01:42:02.669Z] 8:42:02 PM [tsx] change in ./server/routers.ts Restarting...
+[2026-02-19T01:42:04.244Z] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-02-19T01:42:04.576Z] Server running on http://localhost:3000/
+[2026-02-19T01:42:11.868Z] 8:42:11 PM [tsx] change in ./server/routers.ts Restarting...
+[2026-02-19T01:42:13.513Z] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-02-19T01:42:13.836Z] Server running on http://localhost:3000/
+[2026-02-19T01:42:32.719Z] 8:42:32 PM [tsx] change in ./drizzle/schema.ts Restarting...
+[2026-02-19T01:42:34.348Z] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-02-19T01:42:34.641Z] Server running on http://localhost:3000/
+[2026-02-19T01:42:47.711Z] 8:42:47 PM [tsx] change in ./drizzle/schema.ts Restarting...
+[2026-02-19T01:42:48.067Z] c
+[2026-02-19T01:42:48.067Z] node:internal/modules/run_main:122
+[2026-02-19T01:42:48.068Z] triggerUncaughtException(
+[2026-02-19T01:42:48.068Z] ^
+[2026-02-19T01:42:48.068Z] Error [TransformError]: Transform failed with 1 error:
+[2026-02-19T01:42:48.068Z] /home/ubuntu/content_pipeline/drizzle/schema.ts:134:64: ERROR: Expected identifier but found "."
+[2026-02-19T01:42:48.068Z] at failureErrorWithLog (/home/ubuntu/content_pipeline/node_modules/.pnpm/esbuild@0.27.2/node_modules/esbuild/lib/main.js:1467:15)
+[2026-02-19T01:42:48.068Z] at /home/ubuntu/content_pipeline/node_modules/.pnpm/esbuild@0.27.2/node_modules/esbuild/lib/main.js:736:50
+[2026-02-19T01:42:48.068Z] at responseCallbacks.<computed> (/home/ubuntu/content_pipeline/node_modules/.pnpm/esbuild@0.27.2/node_modules/esbuild/lib/main.js:603:9)
+[2026-02-19T01:42:48.068Z] at handleIncomingPacket (/home/ubuntu/content_pipeline/node_modules/.pnpm/esbuild@0.27.2/node_modules/esbuild/lib/main.js:658:12)
+[2026-02-19T01:42:48.068Z] at Socket.readFromStdout (/home/ubuntu/content_pipeline/node_modules/.pnpm/esbuild@0.27.2/node_modules/esbuild/lib/main.js:581:7)
+[2026-02-19T01:42:48.069Z] at Socket.emit (node:events:524:28)
+[2026-02-19T01:42:48.069Z] at addChunk (node:internal/streams/readable:561:12)
+[2026-02-19T01:42:48.069Z] at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+[2026-02-19T01:42:48.069Z] at Readable.push (node:internal/streams/readable:392:5)
+[2026-02-19T01:42:48.069Z] at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+[2026-02-19T01:42:48.069Z] 
+[2026-02-19T01:42:48.069Z] Node.js v22.13.0
+[2026-02-19T01:43:00.073Z] 8:43:00 PM [tsx] change in ./drizzle/schema.ts Rerunning...
+[2026-02-19T01:43:01.729Z] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-02-19T01:43:02.048Z] Server running on http://localhost:3000/
+[2026-02-19T01:43:18.377Z] 8:43:18 PM [tsx] change in ./server/routers.ts Restarting...
+[2026-02-19T01:43:18.679Z] c
+[2026-02-19T01:43:18.679Z] node:internal/modules/run_main:122
+[2026-02-19T01:43:18.679Z] triggerUncaughtException(
+[2026-02-19T01:43:18.679Z] ^
+[2026-02-19T01:43:18.679Z] Error [TransformError]: Transform failed with 1 error:
+[2026-02-19T01:43:18.679Z] /home/ubuntu/content_pipeline/server/routers.ts:353:32: ERROR: Expected ";" but found ")"
+[2026-02-19T01:43:18.679Z] at failureErrorWithLog (/home/ubuntu/content_pipeline/node_modules/.pnpm/esbuild@0.27.2/node_modules/esbuild/lib/main.js:1467:15)
+[2026-02-19T01:43:18.680Z] at /home/ubuntu/content_pipeline/node_modules/.pnpm/esbuild@0.27.2/node_modules/esbuild/lib/main.js:736:50
+[2026-02-19T01:43:18.680Z] at responseCallbacks.<computed> (/home/ubuntu/content_pipeline/node_modules/.pnpm/esbuild@0.27.2/node_modules/esbuild/lib/main.js:603:9)
+[2026-02-19T01:43:18.680Z] at handleIncomingPacket (/home/ubuntu/content_pipeline/node_modules/.pnpm/esbuild@0.27.2/node_modules/esbuild/lib/main.js:658:12)
+[2026-02-19T01:43:18.680Z] at Socket.readFromStdout (/home/ubuntu/content_pipeline/node_modules/.pnpm/esbuild@0.27.2/node_modules/esbuild/lib/main.js:581:7)
+[2026-02-19T01:43:18.680Z] at Socket.emit (node:events:524:28)
+[2026-02-19T01:43:18.680Z] at addChunk (node:internal/streams/readable:561:12)
+[2026-02-19T01:43:18.680Z] at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+[2026-02-19T01:43:18.680Z] at Readable.push (node:internal/streams/readable:392:5)
+[2026-02-19T01:43:18.680Z] at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+[2026-02-19T01:43:18.680Z] 
+[2026-02-19T01:43:18.681Z] Node.js v22.13.0
+[2026-02-19T01:43:28.710Z] 8:43:28 PM [tsx] change in ./server/routers.ts Rerunning...
+[2026-02-19T01:43:30.613Z] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-02-19T01:43:30.908Z] Server running on http://localhost:3000/
+[2026-02-19T01:43:41.416Z] 8:43:41 PM [tsx] change in ./server/routers.ts Restarting...
+[2026-02-19T01:43:43.178Z] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-02-19T01:43:43.472Z] Server running on http://localhost:3000/
+[2026-02-19T01:43:50.260Z] 8:43:50 PM [tsx] change in ./server/routers.ts Restarting...
+[2026-02-19T01:43:51.980Z] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-02-19T01:43:52.300Z] Server running on http://localhost:3000/
+[2026-02-19T01:43:56.949Z] Dev server process group stopped
+[2026-02-19T01:43:56.951Z] ELIFECYCLE  Command failed.
+[2026-02-19T01:43:57.015Z] Dev server exited with code -15
+[2026-02-19T01:43:59.955Z] Starting dev server with command: pnpm run dev
+[2026-02-19T01:44:00.692Z] 
+[2026-02-19T01:44:00.693Z] > content_pipeline@1.0.0 dev /home/ubuntu/content_pipeline
+[2026-02-19T01:44:00.693Z] > NODE_ENV=development tsx watch server/_core/index.ts
+[2026-02-19T01:44:00.693Z] 
+[2026-02-19T01:44:02.334Z] [OAuth] Initialized with baseURL: https://api.manus.im
+[2026-02-19T01:44:02.619Z] Server running on http://localhost:3000/
+[2026-02-19T01:52:04.555Z] 8:52:04 PM [vite] (client) ✨ new dependencies optimized: date-fns
+[2026-02-19T01:52:04.555Z] 8:52:04 PM [vite] (client) ✨ optimized dependencies changed. reloading
+[2026-02-19T01:52:06.311Z] [Auth] Missing session cookie
+[2026-02-19T01:52:07.482Z] [Auth] Missing session cookie
+[2026-02-19T01:52:36.547Z] [Auth] Missing session cookie
+[2026-02-19T01:52:37.722Z] [Auth] Missing session cookie
+[2026-02-19T02:06:02.114Z] 9:06:02 PM [vite] changed tsconfig file detected: /home/ubuntu/content_pipeline/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+[2026-02-19T02:06:02.118Z] 9:06:02 PM [vite] (client) page reload index.html
+[2026-02-19T02:06:02.118Z] 9:06:02 PM [vite] (client) page reload public/.gitkeep
+[2026-02-19T02:06:02.118Z] 9:06:02 PM [vite] (client) page reload public/__manus__/debug-collector.js
+[2026-02-19T02:06:02.118Z] 9:06:02 PM [vite] (client) page reload src/App.tsx
+[2026-02-19T02:06:02.118Z] 9:06:02 PM [vite] (client) page reload src/_core/hooks/useAuth.ts
+[2026-02-19T02:06:02.118Z] 9:06:02 PM [vite] (client) page reload src/components/AIChatBox.tsx
+[2026-02-19T02:06:02.119Z] 9:06:02 PM [vite] (client) page reload src/components/DashboardLayout.tsx
+[2026-02-19T02:06:02.119Z] 9:06:02 PM [vite] (client) page reload src/components/DashboardLayoutSkeleton.tsx
+[2026-02-19T02:06:02.119Z] 9:06:02 PM [vite] (client) page reload src/components/ErrorBoundary.tsx
+[2026-02-19T02:06:02.119Z] 9:06:02 PM [vite] (client) page reload src/components/ManusDialog.tsx
+[2026-02-19T02:06:02.119Z] 9:06:02 PM [vite] (client) page reload src/components/Map.tsx
+[2026-02-19T02:06:02.119Z] 9:06:02 PM [vite] (client) page reload src/components/Markdown.tsx
+[2026-02-19T02:06:02.119Z] 9:06:02 PM [vite] (client) page reload src/components/Pipeline/KanbanBoard.tsx
+[2026-02-19T02:06:02.119Z] 9:06:02 PM [vite] (client) page reload src/components/Pipeline/TaskCard.tsx
+[2026-02-19T02:06:02.120Z] 9:06:02 PM [vite] (client) page reload src/components/ui/accordion.tsx
+[2026-02-19T02:06:02.120Z] 9:06:02 PM [vite] (client) page reload src/components/ui/alert-dialog.tsx
+[2026-02-19T02:06:02.120Z] 9:06:02 PM [vite] (client) page reload src/components/ui/alert.tsx
+[2026-02-19T02:06:02.120Z] 9:06:02 PM [vite] (client) page reload src/components/ui/aspect-ratio.tsx
+[2026-02-19T02:06:02.120Z] 9:06:02 PM [vite] (client) page reload src/components/ui/avatar.tsx
+[2026-02-19T02:06:02.120Z] 9:06:02 PM [vite] (client) page reload src/components/ui/badge.tsx
+[2026-02-19T02:06:02.120Z] 9:06:02 PM [vite] (client) page reload src/components/ui/breadcrumb.tsx
+[2026-02-19T02:06:02.120Z] 9:06:02 PM [vite] (client) page reload src/components/ui/button-group.tsx
+[2026-02-19T02:06:02.120Z] 9:06:02 PM [vite] (client) page reload src/components/ui/button.tsx
+[2026-02-19T02:06:02.121Z] 9:06:02 PM [vite] (client) page reload src/components/ui/calendar.tsx
+[2026-02-19T02:06:02.121Z] 9:06:02 PM [vite] (client) page reload src/components/ui/card.tsx
+[2026-02-19T02:06:02.121Z] 9:06:02 PM [vite] (client) page reload src/components/ui/carousel.tsx
+[2026-02-19T02:06:02.121Z] 9:06:02 PM [vite] (client) page reload src/components/ui/chart.tsx
+[2026-02-19T02:06:02.121Z] 9:06:02 PM [vite] (client) page reload src/components/ui/checkbox.tsx
+[2026-02-19T02:06:02.121Z] 9:06:02 PM [vite] (client) page reload src/components/ui/collapsible.tsx
+[2026-02-19T02:06:02.121Z] 9:06:02 PM [vite] (client) page reload src/components/ui/command.tsx
+[2026-02-19T02:06:02.121Z] 9:06:02 PM [vite] (client) page reload src/components/ui/context-menu.tsx
+[2026-02-19T02:06:02.121Z] 9:06:02 PM [vite] (client) page reload src/components/ui/dialog.tsx
+[2026-02-19T02:06:02.121Z] 9:06:02 PM [vite] (client) page reload src/components/ui/drawer.tsx
+[2026-02-19T02:06:02.122Z] 9:06:02 PM [vite] (client) page reload src/components/ui/dropdown-menu.tsx
+[2026-02-19T02:06:02.122Z] 9:06:02 PM [vite] (client) page reload src/components/ui/empty.tsx
+[2026-02-19T02:06:02.122Z] 9:06:02 PM [vite] (client) page reload src/components/ui/field.tsx
+[2026-02-19T02:06:02.122Z] 9:06:02 PM [vite] (client) page reload src/components/ui/form.tsx
+[2026-02-19T02:06:02.122Z] 9:06:02 PM [vite] (client) page reload src/components/ui/hover-card.tsx
+[2026-02-19T02:06:02.122Z] 9:06:02 PM [vite] (client) page reload src/components/ui/input-group.tsx
+[2026-02-19T02:06:02.122Z] 9:06:02 PM [vite] (client) page reload src/components/ui/input-otp.tsx
+[2026-02-19T02:06:02.122Z] 9:06:02 PM [vite] (client) page reload src/components/ui/input.tsx
+[2026-02-19T02:06:02.123Z] 9:06:02 PM [vite] (client) page reload src/components/ui/item.tsx
+[2026-02-19T02:06:02.123Z] 9:06:02 PM [vite] (client) page reload src/components/ui/kbd.tsx
+[2026-02-19T02:06:02.123Z] 9:06:02 PM [vite] (client) page reload src/components/ui/label.tsx
+[2026-02-19T02:06:02.123Z] 9:06:02 PM [vite] (client) page reload src/components/ui/menubar.tsx
+[2026-02-19T02:06:02.123Z] 9:06:02 PM [vite] (client) page reload src/components/ui/navigation-menu.tsx
+[2026-02-19T02:06:02.123Z] 9:06:02 PM [vite] (client) page reload src/components/ui/pagination.tsx
+[2026-02-19T02:06:02.123Z] 9:06:02 PM [vite] (client) page reload src/components/ui/popover.tsx
+[2026-02-19T02:06:02.123Z] 9:06:02 PM [vite] (client) page reload src/components/ui/progress.tsx
+[2026-02-19T02:06:02.123Z] 9:06:02 PM [vite] (client) page reload src/components/ui/radio-group.tsx
+[2026-02-19T02:06:02.123Z] 9:06:02 PM [vite] (client) page reload src/components/ui/resizable.tsx
+[2026-02-19T02:06:02.124Z] 9:06:02 PM [vite] (client) page reload src/components/ui/scroll-area.tsx
+[2026-02-19T02:06:02.124Z] 9:06:02 PM [vite] (client) page reload src/components/ui/select.tsx
+[2026-02-19T02:06:02.124Z] 9:06:02 PM [vite] (client) page reload src/components/ui/separator.tsx
+[2026-02-19T02:06:02.124Z] 9:06:02 PM [vite] (client) page reload src/components/ui/sheet.tsx
+[2026-02-19T02:06:02.124Z] 9:06:02 PM [vite] (client) page reload src/components/ui/sidebar.tsx
+[2026-02-19T02:06:02.124Z] 9:06:02 PM [vite] (client) page reload src/components/ui/skeleton.tsx
+[2026-02-19T02:06:02.124Z] 9:06:02 PM [vite] (client) page reload src/components/ui/slider.tsx
+[2026-02-19T02:06:02.124Z] 9:06:02 PM [vite] (client) page reload src/components/ui/sonner.tsx
+[2026-02-19T02:06:02.124Z] 9:06:02 PM [vite] (client) page reload src/components/ui/spinner.tsx
+[2026-02-19T02:06:02.125Z] 9:06:02 PM [vite] (client) page reload src/components/ui/switch.tsx
+[2026-02-19T02:06:02.125Z] 9:06:02 PM [vite] (client) page reload src/components/ui/table.tsx
+[2026-02-19T02:06:02.125Z] 9:06:02 PM [vite] (client) page reload src/components/ui/tabs.tsx
+[2026-02-19T02:06:02.125Z] 9:06:02 PM [vite] (client) page reload src/components/ui/textarea.tsx
+[2026-02-19T02:06:02.125Z] 9:06:02 PM [vite] (client) page reload src/components/ui/toggle-group.tsx
+[2026-02-19T02:06:02.125Z] 9:06:02 PM [vite] (client) page reload src/components/ui/toggle.tsx
+[2026-02-19T02:06:02.125Z] 9:06:02 PM [vite] (client) page reload src/components/ui/tooltip.tsx
+[2026-02-19T02:06:02.125Z] 9:06:02 PM [vite] (client) page reload src/const.ts
+[2026-02-19T02:06:02.125Z] 9:06:02 PM [vite] (client) page reload src/contexts/ThemeContext.tsx
+[2026-02-19T02:06:02.125Z] 9:06:02 PM [vite] (client) page reload src/hooks/useComposition.ts
+[2026-02-19T02:06:02.126Z] 9:06:02 PM [vite] (client) page reload src/hooks/useFileUpload.ts
+[2026-02-19T02:06:02.126Z] 9:06:02 PM [vite] (client) page reload src/hooks/useMobile.tsx
+[2026-02-19T02:06:02.126Z] 9:06:02 PM [vite] (client) page reload src/hooks/usePersistFn.ts
+[2026-02-19T02:06:02.126Z] 9:06:02 PM [vite] (client) hmr update /src/index.css
+[2026-02-19T02:06:02.126Z] 9:06:02 PM [vite] (client) page reload src/lib/trpc.ts
+[2026-02-19T02:06:02.126Z] 9:06:02 PM [vite] (client) page reload src/lib/utils.ts
+[2026-02-19T02:06:02.126Z] 9:06:02 PM [vite] (client) page reload src/main.tsx
+[2026-02-19T02:06:02.126Z] 9:06:02 PM [vite] (client) page reload src/pages/ComponentShowcase.tsx
+[2026-02-19T02:06:02.126Z] 9:06:02 PM [vite] (client) page reload src/pages/Home.tsx
+[2026-02-19T02:06:02.126Z] 9:06:02 PM [vite] (client) page reload src/pages/NotFound.tsx
+[2026-02-19T02:06:02.127Z] 9:06:02 PM [vite] (client) page reload src/pages/Pipeline/Pipeline.tsx
+[2026-02-19T02:06:02.127Z] 9:06:02 PM [vite] (client) page reload /home/ubuntu/content_pipeline/shared/const.ts
+[2026-02-19T02:06:02.250Z] 9:06:02 PM [tsx] unlink in ./vite.config.ts Restarting...
+[2026-02-19T02:06:02.485Z] c
+[2026-02-19T02:06:02.486Z] node:internal/modules/run_main:122
+[2026-02-19T02:06:02.486Z] triggerUncaughtException(
+[2026-02-19T02:06:02.486Z] ^
+[2026-02-19T02:06:02.486Z] Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/home/ubuntu/content_pipeline/server/_core/index.ts' imported from /home/ubuntu/content_pipeline/
+[2026-02-19T02:06:02.486Z] at finalizeResolution (node:internal/modules/esm/resolve:275:11)
+[2026-02-19T02:06:02.486Z] at moduleResolve (node:internal/modules/esm/resolve:932:10)
+[2026-02-19T02:06:02.486Z] at defaultResolve (node:internal/modules/esm/resolve:1056:11)
+[2026-02-19T02:06:02.487Z] at nextResolve (node:internal/modules/esm/hooks:748:28)
+[2026-02-19T02:06:02.487Z] at resolveBase (file:///home/ubuntu/content_pipeline/node_modules/.pnpm/tsx@4.21.0/node_modules/tsx/dist/esm/index.mjs?1771466762380:2:3744)
+[2026-02-19T02:06:02.487Z] at resolveDirectory (file:///home/ubuntu/content_pipeline/node_modules/.pnpm/tsx@4.21.0/node_modules/tsx/dist/esm/index.mjs?1771466762380:2:4243)
+[2026-02-19T02:06:02.487Z] at resolveTsPaths (file:///home/ubuntu/content_pipeline/node_modules/.pnpm/tsx@4.21.0/node_modules/tsx/dist/esm/index.mjs?1771466762380:2:4984)
+[2026-02-19T02:06:02.487Z] at resolve (file:///home/ubuntu/content_pipeline/node_modules/.pnpm/tsx@4.21.0/node_modules/tsx/dist/esm/index.mjs?1771466762380:2:5361)
+[2026-02-19T02:06:02.487Z] at nextResolve (node:internal/modules/esm/hooks:748:28)
+[2026-02-19T02:06:02.487Z] at Hooks.resolve (node:internal/modules/esm/hooks:240:30) {
+[2026-02-19T02:06:02.487Z] code: 'ERR_MODULE_NOT_FOUND',
+[2026-02-19T02:06:02.488Z] url: 'file:///home/ubuntu/content_pipeline/server/_core/index.ts'
+[2026-02-19T02:06:02.488Z] }
+[2026-02-19T02:06:02.488Z] 
+[2026-02-19T02:06:02.488Z] Node.js v22.13.0

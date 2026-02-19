@@ -1,0 +1,4 @@
+[2026-02-19T01:52:09.009Z] {"timestamp":1771465926844,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-02-19T01:52:09.009Z] {"timestamp":1771465927145,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-02-19T01:52:39.202Z] {"timestamp":1771465957035,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-02-19T01:52:39.202Z] {"timestamp":1771465957364,"level":"DEBUG","args":["[vite] connected."],"stack":null}
