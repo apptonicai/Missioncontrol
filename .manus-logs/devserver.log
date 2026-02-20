@@ -193,3 +193,7 @@
 [2026-02-19T02:06:02.488Z] }
 [2026-02-19T02:06:02.488Z] 
 [2026-02-19T02:06:02.488Z] Node.js v22.13.0
+[2026-02-20T16:03:40.940Z] Dev server stopped
+[2026-02-20T16:03:50.398Z] Starting dev server with command: pnpm run dev
+[2026-02-20T16:03:50.769Z] ERR_PNPM_NO_IMPORTER_MANIFEST_FOUND  No package.json (or package.yaml, or package.json5) was found in "/home/ubuntu/content_pipeline".
+[2026-02-20T16:03:50.795Z] Dev server exited with code 1
